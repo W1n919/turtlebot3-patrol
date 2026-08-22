@@ -1,0 +1,78 @@
+[0.009s] Invoking command in '/home/rm/turtlebot3_ws/build/dynamixel_sdk_examples': AMENT_PREFIX_PATH=/home/rm/turtlebot3_ws/install/dynamixel_sdk_custom_interfaces:/home/rm/turtlebot3_ws/install/dynamixel_sdk:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rm/turtlebot3_ws/install/dynamixel_sdk_custom_interfaces:/home/rm/turtlebot3_ws/install/dynamixel_sdk:/opt/ros/humble LD_LIBRARY_PATH=/home/rm/turtlebot3_ws/install/dynamixel_sdk_custom_interfaces/lib:/home/rm/turtlebot3_ws/install/dynamixel_sdk/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/rm/turtlebot3_ws/install/dynamixel_sdk_custom_interfaces/local/lib/python3.10/dist-packages:/home/rm/turtlebot3_ws/install/dynamixel_sdk/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/rm/turtlebot3_ws/src/DynamixelSDK/ros/dynamixel_sdk_examples -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/rm/turtlebot3_ws/install/dynamixel_sdk_examples
+[0.054s] -- The C compiler identification is GNU 11.4.0
+[0.099s] -- The CXX compiler identification is GNU 11.4.0
+[0.105s] -- Detecting C compiler ABI info
+[0.166s] -- Detecting C compiler ABI info - done
+[0.171s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.171s] -- Detecting C compile features
+[0.171s] -- Detecting C compile features - done
+[0.173s] -- Detecting CXX compiler ABI info
+[0.240s] -- Detecting CXX compiler ABI info - done
+[0.248s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.248s] -- Detecting CXX compile features
+[0.248s] -- Detecting CXX compile features - done
+[0.251s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.363s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.409s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.436s] -- Found dynamixel_sdk: 4.0.5 (/home/rm/turtlebot3_ws/install/dynamixel_sdk/share/dynamixel_sdk/cmake)
+[0.437s] -- Found dynamixel_sdk_custom_interfaces: 4.0.5 (/home/rm/turtlebot3_ws/install/dynamixel_sdk_custom_interfaces/share/dynamixel_sdk_custom_interfaces/cmake)
+[0.464s] -- Found rosidl_generator_c: 3.1.9 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.468s] -- Found rosidl_adapter: 3.1.9 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.474s] -- Found rosidl_generator_cpp: 3.1.9 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.483s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.494s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.513s] -- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)
+[0.541s] -- Found rmw_implementation_cmake: 6.1.3 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.543s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.612s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[0.635s] -- Found FastRTPS: /opt/ros/humble/include  
+[0.668s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.675s] -- Looking for pthread.h
+[0.730s] -- Looking for pthread.h - found
+[0.730s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[0.788s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[0.788s] -- Found Threads: TRUE  
+[0.827s] -- Found rclpy: 3.3.21 (/opt/ros/humble/share/rclpy/cmake)
+[0.829s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.890s] -- Added test 'copyright' to check source files copyright and LICENSE
+[0.891s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[0.891s] -- Configured cppcheck include dirs: /home/rm/turtlebot3_ws/src/DynamixelSDK/ros/dynamixel_sdk_examples/include
+[0.891s] -- Configured cppcheck exclude dirs and/or files: 
+[0.892s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[0.892s] -- Configured cpplint exclude dirs and/or files: 
+[0.892s] -- Added test 'flake8' to check Python code syntax and style conventions
+[0.893s] -- Added test 'lint_cmake' to check CMake code style
+[0.894s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[0.894s] -- Added test 'uncrustify' to check C / C++ code style
+[0.894s] -- Configured uncrustify additional arguments: 
+[0.895s] -- Added test 'xmllint' to check XML markup files
+[0.896s] -- Configuring done
+[0.903s] -- Generating done
+[0.906s] -- Build files have been written to: /home/rm/turtlebot3_ws/build/dynamixel_sdk_examples
+[0.915s] Invoked command in '/home/rm/turtlebot3_ws/build/dynamixel_sdk_examples' returned '0': AMENT_PREFIX_PATH=/home/rm/turtlebot3_ws/install/dynamixel_sdk_custom_interfaces:/home/rm/turtlebot3_ws/install/dynamixel_sdk:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rm/turtlebot3_ws/install/dynamixel_sdk_custom_interfaces:/home/rm/turtlebot3_ws/install/dynamixel_sdk:/opt/ros/humble LD_LIBRARY_PATH=/home/rm/turtlebot3_ws/install/dynamixel_sdk_custom_interfaces/lib:/home/rm/turtlebot3_ws/install/dynamixel_sdk/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/rm/turtlebot3_ws/install/dynamixel_sdk_custom_interfaces/local/lib/python3.10/dist-packages:/home/rm/turtlebot3_ws/install/dynamixel_sdk/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/rm/turtlebot3_ws/src/DynamixelSDK/ros/dynamixel_sdk_examples -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/rm/turtlebot3_ws/install/dynamixel_sdk_examples
+[0.916s] Invoking command in '/home/rm/turtlebot3_ws/build/dynamixel_sdk_examples': AMENT_PREFIX_PATH=/home/rm/turtlebot3_ws/install/dynamixel_sdk_custom_interfaces:/home/rm/turtlebot3_ws/install/dynamixel_sdk:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rm/turtlebot3_ws/install/dynamixel_sdk_custom_interfaces:/home/rm/turtlebot3_ws/install/dynamixel_sdk:/opt/ros/humble LD_LIBRARY_PATH=/home/rm/turtlebot3_ws/install/dynamixel_sdk_custom_interfaces/lib:/home/rm/turtlebot3_ws/install/dynamixel_sdk/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/rm/turtlebot3_ws/install/dynamixel_sdk_custom_interfaces/local/lib/python3.10/dist-packages:/home/rm/turtlebot3_ws/install/dynamixel_sdk/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/rm/turtlebot3_ws/build/dynamixel_sdk_examples -- -j16 -l16
+[0.959s] [ 50%] Building CXX object CMakeFiles/read_write_node.dir/src/read_write_node.cpp.o
+[9.797s] [100%] Linking CXX executable read_write_node
+[10.080s] [100%] Built target read_write_node
+[10.089s] Invoked command in '/home/rm/turtlebot3_ws/build/dynamixel_sdk_examples' returned '0': AMENT_PREFIX_PATH=/home/rm/turtlebot3_ws/install/dynamixel_sdk_custom_interfaces:/home/rm/turtlebot3_ws/install/dynamixel_sdk:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rm/turtlebot3_ws/install/dynamixel_sdk_custom_interfaces:/home/rm/turtlebot3_ws/install/dynamixel_sdk:/opt/ros/humble LD_LIBRARY_PATH=/home/rm/turtlebot3_ws/install/dynamixel_sdk_custom_interfaces/lib:/home/rm/turtlebot3_ws/install/dynamixel_sdk/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/rm/turtlebot3_ws/install/dynamixel_sdk_custom_interfaces/local/lib/python3.10/dist-packages:/home/rm/turtlebot3_ws/install/dynamixel_sdk/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/rm/turtlebot3_ws/build/dynamixel_sdk_examples -- -j16 -l16
+[10.089s] Invoking command in '/home/rm/turtlebot3_ws/build/dynamixel_sdk_examples': AMENT_PREFIX_PATH=/home/rm/turtlebot3_ws/install/dynamixel_sdk_custom_interfaces:/home/rm/turtlebot3_ws/install/dynamixel_sdk:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rm/turtlebot3_ws/install/dynamixel_sdk_custom_interfaces:/home/rm/turtlebot3_ws/install/dynamixel_sdk:/opt/ros/humble LD_LIBRARY_PATH=/home/rm/turtlebot3_ws/install/dynamixel_sdk_custom_interfaces/lib:/home/rm/turtlebot3_ws/install/dynamixel_sdk/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/rm/turtlebot3_ws/install/dynamixel_sdk_custom_interfaces/local/lib/python3.10/dist-packages:/home/rm/turtlebot3_ws/install/dynamixel_sdk/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/rm/turtlebot3_ws/build/dynamixel_sdk_examples
+[10.096s] -- Install configuration: ""
+[10.096s] -- Execute custom install script
+[10.096s] -- Symlinking: /home/rm/turtlebot3_ws/install/dynamixel_sdk_examples/lib/dynamixel_sdk_examples/read_write_node
+[10.103s] -- Symlinking: /home/rm/turtlebot3_ws/install/dynamixel_sdk_examples/lib/dynamixel_sdk_examples/read_write_node.py
+[10.112s] -- Symlinking: /home/rm/turtlebot3_ws/install/dynamixel_sdk_examples/share/ament_index/resource_index/package_run_dependencies/dynamixel_sdk_examples
+[10.119s] -- Symlinking: /home/rm/turtlebot3_ws/install/dynamixel_sdk_examples/share/ament_index/resource_index/parent_prefix_path/dynamixel_sdk_examples
+[10.126s] -- Symlinking: /home/rm/turtlebot3_ws/install/dynamixel_sdk_examples/share/dynamixel_sdk_examples/environment/ament_prefix_path.sh
+[10.133s] -- Symlinking: /home/rm/turtlebot3_ws/install/dynamixel_sdk_examples/share/dynamixel_sdk_examples/environment/ament_prefix_path.dsv
+[10.141s] -- Symlinking: /home/rm/turtlebot3_ws/install/dynamixel_sdk_examples/share/dynamixel_sdk_examples/environment/path.sh
+[10.148s] -- Symlinking: /home/rm/turtlebot3_ws/install/dynamixel_sdk_examples/share/dynamixel_sdk_examples/environment/path.dsv
+[10.156s] -- Symlinking: /home/rm/turtlebot3_ws/install/dynamixel_sdk_examples/share/dynamixel_sdk_examples/local_setup.bash
+[10.163s] -- Symlinking: /home/rm/turtlebot3_ws/install/dynamixel_sdk_examples/share/dynamixel_sdk_examples/local_setup.sh
+[10.171s] -- Symlinking: /home/rm/turtlebot3_ws/install/dynamixel_sdk_examples/share/dynamixel_sdk_examples/local_setup.zsh
+[10.178s] -- Symlinking: /home/rm/turtlebot3_ws/install/dynamixel_sdk_examples/share/dynamixel_sdk_examples/local_setup.dsv
+[10.185s] -- Symlinking: /home/rm/turtlebot3_ws/install/dynamixel_sdk_examples/share/dynamixel_sdk_examples/package.dsv
+[10.192s] -- Symlinking: /home/rm/turtlebot3_ws/install/dynamixel_sdk_examples/share/ament_index/resource_index/packages/dynamixel_sdk_examples
+[10.202s] -- Symlinking: /home/rm/turtlebot3_ws/install/dynamixel_sdk_examples/share/dynamixel_sdk_examples/cmake/dynamixel_sdk_examplesConfig.cmake
+[10.209s] -- Symlinking: /home/rm/turtlebot3_ws/install/dynamixel_sdk_examples/share/dynamixel_sdk_examples/cmake/dynamixel_sdk_examplesConfig-version.cmake
+[10.217s] -- Symlinking: /home/rm/turtlebot3_ws/install/dynamixel_sdk_examples/share/dynamixel_sdk_examples/package.xml
+[10.225s] Invoked command in '/home/rm/turtlebot3_ws/build/dynamixel_sdk_examples' returned '0': AMENT_PREFIX_PATH=/home/rm/turtlebot3_ws/install/dynamixel_sdk_custom_interfaces:/home/rm/turtlebot3_ws/install/dynamixel_sdk:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rm/turtlebot3_ws/install/dynamixel_sdk_custom_interfaces:/home/rm/turtlebot3_ws/install/dynamixel_sdk:/opt/ros/humble LD_LIBRARY_PATH=/home/rm/turtlebot3_ws/install/dynamixel_sdk_custom_interfaces/lib:/home/rm/turtlebot3_ws/install/dynamixel_sdk/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/rm/turtlebot3_ws/install/dynamixel_sdk_custom_interfaces/local/lib/python3.10/dist-packages:/home/rm/turtlebot3_ws/install/dynamixel_sdk/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/rm/turtlebot3_ws/build/dynamixel_sdk_examples

@@ -1,0 +1,29 @@
+[0.640s] Invoking command in '/home/rm/turtlebot3_ws/build/turtlebot3_example': AMENT_PREFIX_PATH=/home/rm/turtlebot3_ws/install/turtlebot3_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rm/turtlebot3_ws/install/turtlebot3_msgs LD_LIBRARY_PATH=/home/rm/turtlebot3_ws/install/turtlebot3_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/rm/turtlebot3_ws/build/turtlebot3_example/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rm/turtlebot3_ws/install/turtlebot3_example/lib/python3.10/site-packages:/home/rm/turtlebot3_ws/install/turtlebot3_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/rm/turtlebot3_ws/build/turtlebot3_example/build --no-deps symlink_data
+[0.801s] running develop
+[0.885s] running egg_info
+[0.885s] creating turtlebot3_example.egg-info
+[0.885s] writing turtlebot3_example.egg-info/PKG-INFO
+[0.885s] writing dependency_links to turtlebot3_example.egg-info/dependency_links.txt
+[0.885s] writing entry points to turtlebot3_example.egg-info/entry_points.txt
+[0.885s] writing requirements to turtlebot3_example.egg-info/requires.txt
+[0.885s] writing top-level names to turtlebot3_example.egg-info/top_level.txt
+[0.885s] writing manifest file 'turtlebot3_example.egg-info/SOURCES.txt'
+[0.887s] reading manifest file 'turtlebot3_example.egg-info/SOURCES.txt'
+[0.888s] writing manifest file 'turtlebot3_example.egg-info/SOURCES.txt'
+[0.888s] running build_ext
+[0.889s] Creating /home/rm/turtlebot3_ws/install/turtlebot3_example/lib/python3.10/site-packages/turtlebot3-example.egg-link (link to .)
+[0.889s] Installing turtlebot3_absolute_move script to /home/rm/turtlebot3_ws/install/turtlebot3_example/lib/turtlebot3_example
+[0.889s] Installing turtlebot3_interactive_marker script to /home/rm/turtlebot3_ws/install/turtlebot3_example/lib/turtlebot3_example
+[0.889s] Installing turtlebot3_obstacle_detection script to /home/rm/turtlebot3_ws/install/turtlebot3_example/lib/turtlebot3_example
+[0.890s] Installing turtlebot3_patrol_client script to /home/rm/turtlebot3_ws/install/turtlebot3_example/lib/turtlebot3_example
+[0.890s] Installing turtlebot3_patrol_server script to /home/rm/turtlebot3_ws/install/turtlebot3_example/lib/turtlebot3_example
+[0.890s] Installing turtlebot3_relative_move script to /home/rm/turtlebot3_ws/install/turtlebot3_example/lib/turtlebot3_example
+[0.890s] 
+[0.890s] Installed /home/rm/turtlebot3_ws/build/turtlebot3_example
+[0.890s] running symlink_data
+[0.890s] creating /home/rm/turtlebot3_ws/install/turtlebot3_example/share/ament_index
+[0.890s] creating /home/rm/turtlebot3_ws/install/turtlebot3_example/share/ament_index/resource_index
+[0.890s] creating /home/rm/turtlebot3_ws/install/turtlebot3_example/share/ament_index/resource_index/packages
+[0.890s] symbolically linking /home/rm/turtlebot3_ws/build/turtlebot3_example/resource/turtlebot3_example -> /home/rm/turtlebot3_ws/install/turtlebot3_example/share/ament_index/resource_index/packages
+[0.890s] symbolically linking /home/rm/turtlebot3_ws/build/turtlebot3_example/package.xml -> /home/rm/turtlebot3_ws/install/turtlebot3_example/share/turtlebot3_example
+[0.925s] Invoked command in '/home/rm/turtlebot3_ws/build/turtlebot3_example' returned '0': AMENT_PREFIX_PATH=/home/rm/turtlebot3_ws/install/turtlebot3_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rm/turtlebot3_ws/install/turtlebot3_msgs LD_LIBRARY_PATH=/home/rm/turtlebot3_ws/install/turtlebot3_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/rm/turtlebot3_ws/build/turtlebot3_example/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rm/turtlebot3_ws/install/turtlebot3_example/lib/python3.10/site-packages:/home/rm/turtlebot3_ws/install/turtlebot3_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/rm/turtlebot3_ws/build/turtlebot3_example/build --no-deps symlink_data

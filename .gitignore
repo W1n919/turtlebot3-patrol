@@ -1,8 +1,3 @@
-# build artifacts
-build/
-install/
-log/
-
 # misc
 *.pyc
 __pycache__/
