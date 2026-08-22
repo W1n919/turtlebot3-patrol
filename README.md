@@ -51,10 +51,18 @@ python3 ~/turtlebot3_ws/src/three_points_mission.py
 ```
 turtlebot3_ws/
 ├── README.md                          # 本说明
+├── .gitignore
 ├── map.yaml / map.pgm                 # 自建地图（巡检用）
+├── build/                             # colcon 构建产物
+├── install/                           # colcon 安装产物
+├── log/                               # 构建/运行日志
 └── src/
     ├── three_points_mission.py        # 三点巡检核心脚本
-    └── start.sh                       # 一键启动脚本
+    ├── start.sh                       # 一键启动脚本
+    ├── DynamixelSDK/                  # TurtleBot3 依赖（humble 分支）
+    ├── turtlebot3/                    # TurtleBot3 主包（humble 分支）
+    ├── turtlebot3_msgs/               # TurtleBot3 消息定义（humble 分支）
+    └── turtlebot3_simulations/        # TurtleBot3 仿真包（humble 分支）
 ```
 
 ## 实现思路
