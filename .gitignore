@@ -3,12 +3,6 @@ build/
 install/
 log/
 
-# cloned TurtleBot3 source repos (not part of this assignment repo)
-src/DynamixelSDK/
-src/turtlebot3/
-src/turtlebot3_msgs/
-src/turtlebot3_simulations/
-
 # misc
 *.pyc
 __pycache__/
